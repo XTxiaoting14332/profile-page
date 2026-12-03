@@ -1,5 +1,38 @@
 [
   {
+    "title": "gemini-agent-mcp",
+    "description": "A remote MCP (Model Context Protocol) agent harness that lets Gemini Web or CLI clients inspect workspaces, read and edit files, track diffs, and execute shell commands on local machines behind NAT via a lightweight gateway and Go client binary.",
+    "tags": [
+      "TypeScript",
+      "⭐ 27"
+    ],
+    "repoUrl": "https://github.com/XTxiaoting14332/gemini-agent-mcp",
+    "stars": 27,
+    "language": "TypeScript"
+  },
+  {
+    "title": "llmpdf",
+    "description": "Run a small Chinese chat model in a PDF file",
+    "tags": [
+      "Python",
+      "⭐ 7"
+    ],
+    "repoUrl": "https://github.com/XTxiaoting14332/llmpdf",
+    "stars": 7,
+    "language": "Python"
+  },
+  {
+    "title": "WhiskerWind",
+    "description": "基于自动化操作实现的 QQ 协议端",
+    "tags": [
+      "Python",
+      "⭐ 11"
+    ],
+    "repoUrl": "https://github.com/XTxiaoting14332/WhiskerWind",
+    "stars": 11,
+    "language": "Python"
+  },
+  {
     "title": "web-ai-proxy",
     "description": "基于浏览器插件自动填充方案的AI网页反代玩具",
     "tags": [
@@ -11,59 +44,15 @@
     "language": "Dart"
   },
   {
-    "title": "nonebot-flutter-gui",
-    "description": "_✨新一代NoneBot图形化界面✨_",
+    "title": "fake-ai-api",
+    "description": "整蛊朋友的小玩具XD",
     "tags": [
-      "Dart",
-      "⭐ 68"
+      "JavaScript",
+      "⭐ 123"
     ],
-    "repoUrl": "https://github.com/NonebotGUI/nonebot-flutter-gui",
-    "stars": 68,
-    "language": "Dart"
-  },
-  {
-    "title": "nonebot-flutter-webui-dashboard",
-    "description": "NoneBot GUI的 WebUI版本",
-    "tags": [
-      "Dart",
-      "⭐ 32"
-    ],
-    "repoUrl": "https://github.com/NonebotGUI/nonebot-flutter-webui-dashboard",
-    "stars": 32,
-    "language": "Dart"
-  },
-  {
-    "title": "nonebot-agent",
-    "description": "✨ 通过 API 来管理你的 NoneBot ✨",
-    "tags": [
-      "Dart",
-      "⭐ 17"
-    ],
-    "repoUrl": "https://github.com/NonebotGUI/nonebot-agent",
-    "stars": 17,
-    "language": "Dart"
-  },
-  {
-    "title": "esp32-ai-backend",
-    "description": "✨ESP32接入AI对话模型的后端实现✨",
-    "tags": [
-      "Python",
-      "⭐ 7"
-    ],
-    "repoUrl": "https://github.com/XTxiaoting14332/esp32-ai-backend",
-    "stars": 7,
-    "language": "Python"
-  },
-  {
-    "title": "kindle-linux-deploy",
-    "description": "Deploy Linux on your kindle",
-    "tags": [
-      "Code",
-      "⭐ 35"
-    ],
-    "repoUrl": "https://github.com/XTxiaoting14332/kindle-linux-deploy",
-    "stars": 35,
-    "language": "Code"
+    "repoUrl": "https://github.com/XTxiaoting14332/fake-ai-api",
+    "stars": 123,
+    "language": "JavaScript"
   },
   {
     "title": "profile-page",

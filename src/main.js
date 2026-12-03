@@ -97,6 +97,13 @@ function initClock() {
  */
 function renderProfile() {
   const p = profileConfig.personal;
+  if (p.avatar) {
+    const favicon = document.getElementById('site-favicon');
+    const appleIcon = document.getElementById('site-apple-icon');
+    if (favicon) favicon.href = p.avatar;
+    if (appleIcon) appleIcon.href = p.avatar;
+  }
+
   const avatar = document.getElementById('user-avatar');
   if (avatar) {
     avatar.src = p.avatar;
