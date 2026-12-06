@@ -35,6 +35,13 @@ export const profileConfig = {
     profileUrl: "https://wakatime.com/@XTxiaoting14332",
   },
 
+  // Tokens.ci AI Token 统计卡片 (未配置时自动隐藏该板块)
+  tokens: {
+    username: "XTxiaoting14332",
+    profileUrl: "https://tokens.ci/u/XTxiaoting14332",
+    embedUrl: "https://tokens.ci/api/embed/XTxiaoting14332/svg?graph=1&today=1&tokens=compact&cost=compact",
+  },
+
   // 技术栈、系统与工具链
   techStack: [
     {

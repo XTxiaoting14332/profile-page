@@ -490,6 +490,40 @@
 }
 
 /* ==========================================================================
+   4.5 AI Token Usage (Tokens.ci Embed Card)
+   ========================================================================== */
+.tokens-embed-wrap {
+  background: var(--bg-card-subtle);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.tokens-embed-link {
+  display: block;
+  width: 100%;
+  max-width: 740px;
+  text-decoration: none;
+  border-radius: 12px;
+  transition: transform var(--transition-fast);
+}
+
+.tokens-embed-link:hover {
+  transform: translateY(-1px);
+}
+
+.tokens-embed-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+/* ==========================================================================
    5. Tech Stack Card (Clean Icon Grid)
    ========================================================================== */
 .tech-tabs {
@@ -1105,6 +1139,10 @@
     width: 6px;
     height: 6px;
     border-radius: 1px;
+  }
+
+  .tokens-embed-wrap {
+    padding: 8px;
   }
 
   /* Tech Grid 2 cols on mobile */

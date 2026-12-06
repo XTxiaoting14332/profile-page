@@ -4,10 +4,10 @@
     "description": "A remote MCP (Model Context Protocol) agent harness that lets Gemini Web or CLI clients inspect workspaces, read and edit files, track diffs, and execute shell commands on local machines behind NAT via a lightweight gateway and Go client binary.",
     "tags": [
       "TypeScript",
-      "⭐ 27"
+      "⭐ 45"
     ],
     "repoUrl": "https://github.com/XTxiaoting14332/gemini-agent-mcp",
-    "stars": 27,
+    "stars": 45,
     "language": "TypeScript"
   },
   {
@@ -48,10 +48,10 @@
     "description": "整蛊朋友的小玩具XD",
     "tags": [
       "JavaScript",
-      "⭐ 123"
+      "⭐ 125"
     ],
     "repoUrl": "https://github.com/XTxiaoting14332/fake-ai-api",
-    "stars": 123,
+    "stars": 125,
     "language": "JavaScript"
   },
   {

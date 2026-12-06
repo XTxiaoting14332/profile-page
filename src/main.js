@@ -11,6 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
   renderProfile();
   renderGitHubStatsAndHeatmap();
   renderWakaTime();
+  renderTokensCard();
   renderTechStack();
   renderProjects();
   renderFriends();
@@ -63,6 +64,26 @@ function applyThemeMode(mode) {
     root.setAttribute('data-theme', isDark ? 'dark' : 'light');
   } else {
     root.setAttribute('data-theme', mode);
+  }
+
+  syncTokensCardTheme();
+}
+
+function syncTokensCardTheme() {
+  const img = document.getElementById('tokens-stats-img');
+  const t = profileConfig.tokens;
+  if (!img || !t?.embedUrl) return;
+
+  const activeTheme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+  try {
+    const url = new URL(t.embedUrl);
+    url.searchParams.set('theme', activeTheme);
+    const nextSrc = url.toString();
+    if (img.getAttribute('src') !== nextSrc) {
+      img.src = nextSrc;
+    }
+  } catch (e) {
+    // Keep original src if embedUrl is invalid
   }
 }
 
@@ -407,6 +428,44 @@ async function renderWakaTime() {
 
   // If live data is unavailable or not configured, hide the card completely
   card.style.display = 'none';
+}
+
+/**
+ * 5.5 AI Token Usage (Tokens.ci Embed Card)
+ */
+function renderTokensCard() {
+  const card = document.getElementById('tokens-card');
+  if (!card) return;
+
+  const t = profileConfig.tokens;
+  if (!t || !t.embedUrl) {
+    card.style.display = 'none';
+    return;
+  }
+
+  const iconSpan = document.getElementById('tokens-title-icon');
+  if (iconSpan && icons.tokens) {
+    iconSpan.innerHTML = icons.tokens;
+  }
+
+  const profileLink = document.getElementById('tokens-profile-link');
+  if (profileLink && t.profileUrl) {
+    profileLink.href = t.profileUrl;
+    if (t.username) profileLink.textContent = `@${t.username} ↗`;
+  }
+
+  const embedLink = document.getElementById('tokens-embed-link');
+  if (embedLink && t.profileUrl) {
+    embedLink.href = t.profileUrl;
+    if (t.username) embedLink.title = `Tokens Stats for @${t.username}`;
+  }
+
+  const img = document.getElementById('tokens-stats-img');
+  if (img && t.username) {
+    img.alt = `Tokens Stats for @${t.username}`;
+  }
+
+  syncTokensCardTheme();
 }
 
 /**
